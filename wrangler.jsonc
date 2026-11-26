@@ -1,0 +1,13 @@
+
+{
+  "name": "wrangler-d1-repro-7404",
+  "main": "src/index.js",
+  "compatibility_date": "2026-09-15",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "simg-r2-alfa2-data",
+      "database_id": "28f759e8-12cf-4cd6-b288-36dcceee8c6a"
+    }
+  ]
+}
